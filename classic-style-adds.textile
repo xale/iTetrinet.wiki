@@ -8,3 +8,6 @@ If the server has enabled "classic mode", (one of the arguments to the [[new gam
 Garbage-line generation algorithm:
 # fill the line with random, non-empty, non-special cells
 # choose a single column at random, and clear it
+
+Example implementation, in C, using BSD's <code>random</code>:
+<pre><code></code></pre>
