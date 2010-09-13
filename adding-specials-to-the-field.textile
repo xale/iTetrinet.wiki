@@ -15,6 +15,7 @@ As you may have noticed, there are some... oddities... in this method. First off
 
 As such, iTetrinet uses an alternative method:
 (The arrangement of the actual code is also different, and is reflected here)
+# count the number of non-special cells on the field
 # if there are non-special filled cells on the field:
 ## select a non-special cell at random, and replace it with a random special
 # otherwise:
