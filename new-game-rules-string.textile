@@ -22,5 +22,5 @@ or
 | <code>special capacity</code> | integer | <code>≥1</code> | the number of specials a player can hold in his or her queue at a given time. specials collected beyond this number are discarded |
 | <code>block frequencies</code> | string of 100 integers | <code>1</code> - <code>7</code> | the frequency of occurrence (each number being 1%) of each of the different [[block types]] |
 | <code>special frequencies</code> | string of 100 integers | <code>1</code> - <code>9</code> | the frequency of occurrence of each of the different [[special blocks]] |
-| <code>average levels</code> | integer | <code>1</code> or <code>0</code> | if <code>1</code>, the client should display the average levels of all players in the game (<code>0</code> just means the value is hidden) |
-| <code>classic mode</code> | <code>1</code> or <code>0</code> | if <code>1</code>, [[classic-style adds]] are enabled |
+| <code>average levels</code> | boolean | <code>1</code> or <code>0</code> | if <code>1</code>, the client should display the average levels of all players in the game (<code>0</code> just means the value is hidden) |
+| <code>classic mode</code> | boolean | <code>1</code> or <code>0</code> | if <code>1</code>, [[classic-style adds]] are enabled |
