@@ -10,4 +10,8 @@ Garbage-line generation algorithm:
 # choose a single column at random, and clear it
 
 Example implementation, in C, using BSD's <code>random</code>:
-<pre><code></code></pre>
+<pre><code>for (int column = 0; column < NUM_COLUMNS; column++)
+{
+    field_contents[garbage_row][column] = (random() % NUM_CELL_COLORS) + 1;
+}
+field_contents[garbage_row][random() % NUM_COLUMNS] = 0;</code></pre>
