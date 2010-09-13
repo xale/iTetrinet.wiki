@@ -24,7 +24,7 @@ h2. Client Info:
 
 (Optional; not part of the protocol)
 
-Used to send the name and version of the client application to the server. Not all servers will accept this message—those that do will request it by sending a Client Info Request (see [[tetrinet protocol: server-to-client messages]]) first.
+Used to send the name and version of the client application to the server. Not all servers will accept this message—those that do will request it by sending a Client Info Request (see [[tetrinet protocol: server-to-client messages]].)
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>client name</code> | string | | the name of the client application (e.g., "iTetrinet") |
