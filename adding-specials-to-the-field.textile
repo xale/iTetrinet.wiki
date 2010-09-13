@@ -1,6 +1,6 @@
 When the player completes a certain number of lines, specified by the server [[at the beginning of the game|new game rules string]], a number of [[special blocks|what the specials do]] are added to his or her field, to be collected when the player completes the lines they appear on.
 
-The algorithm for adding these special blocks to the field is a bit complicated, and very poorly documented. The gtetrinet source, which claims to imitate the behavior of the original TetiNET client, does this:
+The algorithm for adding a special block to the field is a bit complicated, and very poorly documented. The GTetrinet source, which claims to imitate the behavior of the original TetiNET client, does this:
 # count the number of filled cells on the field that do not contain specials
 # if the number of non-special filled cells is 0 (i.e., the board is empty, or contains only specials):
 ## try the following 20 times:
@@ -11,18 +11,78 @@ The algorithm for adding these special blocks to the field is a bit complicated,
 # if there are non-special cells on the board:
 ## choose one of the non-special cells at random, and replace it with a random special
 
-As you may have noticed, there are some... oddities... in this method. First off, there is absolutely no reason to check for columns with non-special cells in them in the "no non-specials found" branch; we wouldn't be in that branch if any such column existed. Secondly, there is a (somewhat remote) possibility that, even when there are empty columns present on the board, that branch may not add any specials to the board; I have chosen to replicate this chance, however, for consistency's sake.
+As you may have noticed, there are some... oddities... in this method. First off, there is absolutely no reason to check for columns with non-special cells in them in the "no non-specials found" branch; we wouldn't be in that branch if any such column existed. Secondly, there is a (somewhat remote) possibility that, even when there are empty columns present on the board, that branch may not add any specials to the board; I have chosen to replicate this chance, however, for consistency's sake, as iTetrinet would otherwise spawn slightly more specials than other clients.
 
 As such, iTetrinet uses an alternative method:
 (The arrangement of the actual code is also different, and is reflected here)
 # if there are non-special filled cells on the field:
 ## select a non-special cell at random, and replace it with a random special
 # otherwise:
-## select an column at random
+## try the following 20 times:
+### select a column at random
 ### if the column is empty, place a random special in the bottom row
 ### otherwise, abandon placing any further specials
 
 (A note: on a field with no non-special cells, and the bottom row almost completely filled with specials except for one column, this algorithm will only add the final special—and therefore complete the line—approximately 82% of the time.)
 
-A sample implementation of iTetrinet's method, in C, using BSD's <code>random()</code>:
-<pre><code></code></pre>
+A sample implementation of iTetrinet's method, in C, using BSD's <code>random()</code> (note that in iTetrinet, the field is indexed from bottom-to-top, i.e., row 0 is the bottom row):
+<pre><code>void add_specials(int specials_count)
+{
+    int non_special_cells = 0;
+    char cell;
+    for (int row = 0; row < NUM_ROWS; row++)
+    {
+        for (int column = 0; column < NUM_COLUMNS; column++)
+        {
+            cell = field_contents[row][column];
+            if ((cell > 0) && (cell < NUM_CELL_COLORS))
+                non_special_cells++;
+        }
+    }
+    for (int specials_added = 0; specials_added < specials_count; specials_added++)
+    {
+        if (non_special_cells > 0)
+        {
+            int cells_left = random() % non_special_cells;
+            for (int row = 0; row < NUM_ROWS; row++)
+            {
+                for (int column = 0; column < NUM_COLUMNS; column++)
+                {
+                    cell = field_contents[row][column];
+                    if ((cell > 0) && (cell < NUM_CELL_COLORS))
+                    {
+                        if (cells_left == 0)
+                        {
+                            field_contents[row][column] = random_special(special_frequencies);
+                            non_special_cells--;
+                            goto next_special;
+                        }
+                        cells_left--;
+                    }
+                }
+            }
+        }
+        else
+        {
+            int tries;
+            for (tries = 0; tries < 20; tries++)
+            {
+                int row, column = random() % NUM_COLUMNS;
+                for (row = 0; row < NUM_ROWS; row++)
+                {
+                    if (field_contents[row][column] > 0)
+                        break;
+                }
+                if (row < NUM_ROWS)
+                {
+                    field_contents[0][column] = random_special(special_frequencies);
+                    goto next_special;
+                }
+            }
+            if (tries == 20)
+                goto abandon;
+        }
+        next_special:
+    }
+    abandon:
+}</code></pre>
