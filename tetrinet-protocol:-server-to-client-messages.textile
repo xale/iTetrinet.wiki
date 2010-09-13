@@ -1,4 +1,4 @@
-The TetriNET protocol specifies the following message types for communication sent from the server to the client:
+The TetriNET protocol specifies the following message types for communication sent from the server to its connected clients:
 
 h1. Players
 
