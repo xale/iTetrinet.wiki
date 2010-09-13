@@ -5,7 +5,7 @@ Under certain circumstances, (specifically, the "addline" [[special block|specia
 
 Note that this algorithm *can* result in a completely empty row.
 
-Example implementation (in C, using BSD's random(); substitute your favorite language and RNG):
+Example implementation (in C, using BSD's <code>random()</code>; substitute your favorite language and RNG):
 <pre><code>for (int column = 0; column < NUM_COLUMNS; column++)
 {
     field_contents[row][column] = random() % (NUM_CELL_COLORS + 1);
