@@ -46,7 +46,7 @@ h2. Winlist
 
 (Variable-length list of arguments, spaces between each set of three.)
 
-Sent to a single client immediately after that client connects. Specifies the list of players and teams that hold the highest number of wins on this server.
+Sent to a single client immediately after that client connects, and to all clients after the end of a game. Specifies the list of players and teams that hold the highest number of wins on this server.
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>type</code> | char | <code>t</code> or <code>p</code> | specifies whether the entry is a team (<code>t</code>) or a player (<code>p</code>) |
@@ -133,17 +133,34 @@ h2. Classic-Style Add-Lines:
 Sent to all clients (except the sender) whenever a player completes multiple lines in a game with "classic mode" enabled, (see [[new game rules string]]) triggering a [[classic-style add|classic-style adds]]. The <code>targetnum</code> argument should always be <code>0</code>, since classic-style adds affect all players except the sender.
 
 |_. arguments |_. type |_{width:70px}. values |_. meaning |
-| <code>numlines</code> | char | <code>1</code>, <code>2</code>, or <code>4</code> | the number of lines added to field (<i>not necessarily the same as the number of lines cleared</i>) |
+| <code>numlines</code> | char | <code>1</code>, <code>2</code>, or <code>4</code> | the number of lines added to field <i>(not necessarily the same as the number of lines cleared)</i> |
 | <code>sendernum</code> | integer | <code>0</code> - <code>6</code> | the number of the player who cleared the lines (<code>0</code> indicates lines added to everyone's board by the server) |
 
 h2. Player Lost:
 
+<code>playerlost <playernum></code>
+
+Sent to all clients (including the player in question) when a player's board fills up and he or she loses the game in progress.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>playernum</code> | integer | <code>1</code> - <code>6</code> | the number of the player who has lost the game |
+
 h2. Player Won:
+
+<code>playerwon <playernum></code>
 
 h2. Pause Game:
 
+<code>pause <state> <playernum></code>
+
 h2. End Game:
+
+<code>endgame</code>
 
 h1. Miscellaneous
 
 h2. No Connecting:
+
+<code>noconnecting <reason></code>
+
+h2: Heartbeat:
