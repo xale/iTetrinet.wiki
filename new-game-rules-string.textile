@@ -26,7 +26,7 @@ The number of levels a player advances when he or she completes the requisite nu
 When a player clears this number of lines, specials are added to his or her board.
 
 <code>specials added</code>
-The number of specials added to a player's board when he or she completes the requisite number of lines, specified by <code>lines per special</code>.
+The number of specials added to a player's board when he or she completes the requisite number of lines, specified by <code>lines per special</code>. See [[adding specials to the field]] for more information.
 
 <code>special capacity</code>
 The number of specials each player can hold in their queue at a given time. Specials collected beyond this number are discarded.
