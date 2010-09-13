@@ -109,7 +109,7 @@ h2. Level Update:
 
 <code>lvl <playernum> <levelnum></code>
 
-Sent to all clients whenever a player's game level changes.
+Sent to all clients (<i>including</i> the original sender) whenever a player's game level changes.
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>playernum</code>| integer | <code>1</code> - <code>6</code> | the player number whose game level has changed |
