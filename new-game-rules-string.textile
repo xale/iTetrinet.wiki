@@ -19,7 +19,7 @@ or
 | <code>level increment</code> | integer | ≥<code>0</code> | the number of levels a player advances when he or she completes the requisite number of lines |
 | <code>lines per special</code> | integer | ≥<code>1</code> | the number of lines a player must clear before [[specials are added|adding specials to the field]] to his or her field |
 | <code>specials added</code> | integer | ≥<code>0</code> | the number of specials added to a player's board when he or she completes the requisite number of lines |
-| <code>special capacity</code> | integer | ≥<code>1</code> | the number of specials a player can hold in his or her queue at a given time. specials collected beyond this number are discarded |
+| <code>special capacity</code> | integer | ≥<code>0</code> | the number of specials a player can hold in his or her queue at a given time. specials collected beyond this number are discarded |
 | <code>block frequencies</code> | string of 100 integers | <code>1</code> - <code>7</code> | the frequency of occurrence (each number being 1%) of each of the different [[block types]] |
 | <code>special frequencies</code> | string of 100 integers | <code>1</code> - <code>9</code> | the frequency of occurrence of each of the different [[special blocks]] |
 | <code>average levels</code> | boolean | <code>1</code> or <code>0</code> | if <code>1</code>, the client should display the average levels of all players in the game (<code>0</code> just means the value is hidden) |
