@@ -149,6 +149,11 @@ h2. Player Won:
 
 <code>playerwon <playernum></code>
 
+Sent to all players when all but one player has lost the current game, leaving only the winning player.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>playernum</code> | integer | <code>1</code> - <code>6</code> | the number of the winning player |
+
 h2. Pause Game:
 
 <code>pause <state> <playernum></code>
