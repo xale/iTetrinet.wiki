@@ -8,41 +8,20 @@ This string, which represents the game rules, breaks down as follows:
 
 <pre><code>newgame <starting height> <starting level> <lines per level> <level increment> <lines per special> <specials added> <special capacity> <block frequencies> <special frequencies> <average levels> <classic rules></code></pre>
 
+or
+
+<pre><code>******* <starting height> <starting level> <lines per level> <level increment> <lines per special> <specials added> <special capacity> <block frequencies> <special frequencies> <average levels> <classic rules></code></pre>
+
 |_{width:115px}. argument |_. type |_{width:45px}. values |_. meaning |
-| <code>starting height</code> | integer | <code>≥0</code> | the number of [[garbage lines|generating garbage lines]] that should be present at the bottom of each player's board when the game starts |
-
-<code>starting level</code>
-The level at which all players begin the game.
-
-<code>lines per level</code>
-The number of cleared lines required for a player to advance to the next level.
-
-<code>level increment</code>
-The number of levels a player advances when he or she completes the requisite number of lines, specified by <code>lines per level</code>.
-
-<code>lines per special</code>
-When a player clears this number of lines, specials are added to his or her board.
-
-<code>specials added</code>
-The number of specials added to a player's board when he or she completes the requisite number of lines, specified by <code>lines per special</code>. See [[adding specials to the field]] for more information.
-
-<code>special capacity</code>
-The number of specials each player can hold in their queue at a given time. Specials collected beyond this number are discarded.
-
-<code>block frequencies</code>
-This string of 100 numbers represents the frequency of occurrence (each number being 1%) for each of the different block types:
-
-|_.number|_.block type|_.image|
-|1|line or I|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_1.jpg!|
-|2|square or O|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_2.jpg!|
-|3|reverse-L or J|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_3.jpg!|
-|4|L|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_4.jpg!|
-|5|reverse-S or Z|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_5.jpg!|
-|6|S|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_6.jpg!|
-|7|T|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_7.jpg!|
-
-<code>special frequencies</code>
-Another string of 100 numbers, this time representing the frequency of specials:
+| <code>starting height</code> | integer | <code>≥0</code> | the number of [[garbage lines|generating garbage lines]] that should be present at the bottom of each player's field when the game starts |
+| <code>starting level</code> | integer | <code>≥1</code> | the level at which all players begin the game |
+| <code>lines per level</code> | integer | <code>≥1</code> | the number of lines a player must clear to advance to the next level |
+| <code>level increment</code> | integer | <code>≥1</code> | the number of levels a player advances when he or she completes the requisite number of lines |
+| <code>lines per special</code> | integer | <code>≥1</code> | the number of lines a player must clear before [[specials are added|adding specials to the field]] to his or her field |
+| <code>specials added</code> | integer | <code>≥1</code> | the number of specials added to a player's board when he or she completes the requisite number of lines |
+| <code>special capacity</code> | integer | <code>≥1</code> | the number of specials a player can hold in his or her queue at a given time. specials collected beyond this number are discarded |
+| <code>block frequencies</code> | string of 100 integers | <code>1</code> - <code>7</code> | the frequency of occurrence (each number being 1%) of each of the different [[block types]] |
+| <code>special frequencies</code> | string of 100 integers | <code>1</code> - <code>9</code> | the frequency of occurrence of each of the different [[special blocks]] |
 
 |_.number|_.special type|_.image|
 |1|addline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_8.jpg!|
