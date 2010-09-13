@@ -73,6 +73,52 @@ Used to start a new game, or stop a game in progress. Servers will only respond 
 | <code>state</code> | boolean | <code>1</code> or <code> 0</code> | indicates whether the game should be started or stopped: <code>1</code> signifies "start game," <code>0</code> signifies "stop game" |
 | <code>playernum</code> | integer | <code>1</code> - <code>6</code> | the local player's player number; must be the smallest player number among players in the server for this message to work |
 
+h2. Field Update:
+
+See [[field updates]]
+
+h2. Level Update:
+
+<code>lvl <playernum> <levelnum></code>
+
+Sent when the local player reaches a higher level in the game, which occurs when the local player completes a certain number of lines, specified in the [[new game rules string]] at the beginning of the game.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>playernum</code>| integer | <code>1</code> - <code>6</code> | the local player's player number |
+| <code>levelnum</code> | integer | | the local player's new game level |
+
+h2. Send Special:
+
+<code>sb <targetnum> <specialtype> <sendernum></code>
+
+Sent when the local player uses a [[special|special blocks]] on another player.
+
+|_. arguments |_. type |_. values |_. meaning |
+| <code>targetnum</code> | integer | <code>1</code> - <code>6</code> | the player chosen by the local player to receive the special |
+| <code>specialtype</code> | char | <code>a</code>, <code>b</code>, <code>c</code>, <code>g</code>, <code>n</code>, <code>o</code>, <code>q</code>, <code>r</code>, or <code>s</code> | the type of special used (see [[special blocks]]) |
+| <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the local player's player number |
+
+h2. Send Classic-Style Add-Lines:
+
+<code>sb 0 cs<numlines> <sendernum></code>
+
+(A minor variation of the "Send Special" message, above.)
+
+Sent when the local player completes multiple lines simultaneously in a game with "classic mode" enabled, (see [[new game rules string]]) triggering a [[classic-style add|classic-style adds]]. The <code>targetnum</code> field of the message should always be <code>0</code>, since classic-style adds affect all players except the sender.
+
+|_. arguments |_. type |_{width:70px}. values |_. meaning |
+| <code>numlines</code> | char | <code>1</code>, <code>2</code>, or <code>4</code> | the number of lines added to other players' fields; one line is sent if the local player clears two lines, two if three lines are cleared, and four if a full four lines is cleared |
+| <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the local player's player number |
+
+h2. Player Lost:
+
+<code>playerlost <playernum></code>
+
+Sent when the local player loses the game; i.e., when his or her field is full to the point that the next block cannot be moved onto it.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>playernum</code> | integer | <code>1</code> - <code>6</code> | the local player's player number |
+
 h2. Pause/Resume Game:
 
 <code>pause <state> <playernum></code>
