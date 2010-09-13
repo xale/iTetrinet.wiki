@@ -22,19 +22,5 @@ or
 | <code>special capacity</code> | integer | <code>≥1</code> | the number of specials a player can hold in his or her queue at a given time. specials collected beyond this number are discarded |
 | <code>block frequencies</code> | string of 100 integers | <code>1</code> - <code>7</code> | the frequency of occurrence (each number being 1%) of each of the different [[block types]] |
 | <code>special frequencies</code> | string of 100 integers | <code>1</code> - <code>9</code> | the frequency of occurrence of each of the different [[special blocks]] |
-
-|_.number|_.special type|_.image|
-|1|addline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_8.jpg!|
-|2|clearline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_1.jpg!|
-|3|nukefield|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_2.jpg!|
-|4|randomclear|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_3.jpg!|
-|5|switchfield|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_4.jpg!|
-|6|clearspecials|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_5.jpg!|
-|7|gravity|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_6.jpg!|
-|8|quakefield|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_7.jpg!|
-|9|blockbomb|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_8.jpg!|
-
-<code>average levels</code>
-<code>1</code> or <code>0</code>. If <code>1</code>, the client should display the average levels of all players in the game. (<code>0</code> just means the value is hidden.)
-<code>classic mode</code>
-<code>1</code> or <code>0</code>. If <code>1</code>, [[classic-style adds]] are enabled.
+| <code>average levels</code> | integer | <code>1</code> or <code>0</code> | if <code>1</code>, the client should display the average levels of all players in the game (<code>0</code> just means the value is hidden) |
+| <code>classic mode</code> | <code>1</code> or <code>0</code> | if <code>1</code>, [[classic-style adds]] are enabled |
