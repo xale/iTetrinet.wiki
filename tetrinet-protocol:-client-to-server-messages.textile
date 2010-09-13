@@ -12,7 +12,7 @@ h2. Client Info:
 
 (Optional; not part of the protocol)
 
-Used to send the name and version of the client application to the server. Not all servers will accept this message; those that do will request it by sending a [[tetrinet protocol: server-to-client messages|tetrinet protocol: server-to-client messages#Client Info Request]] first.
+Used to send the name and version of the client application to the server. Not all servers will accept this message; those that do will request it by sending a Client Info Request (see [[tetrinet protocol: server-to-client messages]]) first.
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>number</code> | integer | <code>1</code> - <code>6</code> | the player number for the new client's player |
