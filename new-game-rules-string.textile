@@ -34,7 +34,7 @@ The number of specials each player can hold in their queue at a given time. Spec
 <code>block frequencies</code>
 This string of 100 numbers represents the frequency of occurrence (each number being 1%) for each of the different block types:
 
-|number|block type|image|
+|_.number|_.block type|_.image|
 |1|line|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_1.jpg!|
 |2|square|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_2.jpg!|
 |3|reverse-L|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_3.jpg!|
@@ -46,7 +46,7 @@ This string of 100 numbers represents the frequency of occurrence (each number b
 <code>special frequencies</code>
 Another string of 100 numbers, this time representing the frequency of specials:
 
-|number|special type|image|
+|_.number|_.special type|_.image|
 |1|addline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_8.jpg!|
 |2|clearline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_1.jpg!|
 |3|nukefield|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_2.jpg!|
