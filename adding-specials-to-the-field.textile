@@ -1,0 +1,11 @@
+When the player completes a certain number of lines, specified by the server [[at the beginning of the game|new game rules string]], a number of [[special blocks|what the specials do]] are added to his or her field, to be collected when the player completes the lines they appear on.
+
+The algorithm for adding these special blocks to the field is a bit complicated, and very poorly documented. The gtetrinet source, which claims to imitate the behavior of the original TetiNET client, does this:
+# count the number of filled cells on the field that do not contain specials
+# if the number of non-special filled cells is 0 (i.e., the board is empty, or contains only specials):
+## try the following 20 times:
+### select a column of the board at random
+### starting at the top of the board, check each cell in the selected column until we find a filled cell or the bottom of the board
+## if we found a filled cell, or reached the bottom of the board in 20 tries or less:
+
+(FIXME: finish)
