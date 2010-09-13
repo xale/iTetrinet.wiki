@@ -58,7 +58,7 @@ Another string of 100 numbers, this time representing the frequency of specials:
 |9|blockbomb|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_8.jpg!|
 
 <code>average levels</code>
-1 or 0. Not exactly sure what this does yet.
+<code>1</code> or <code>0</code>. If <code>1</code>, the client should display the average levels of all players in the game. FIXME: does this include players who have already lost? What should the client do if this is <code>0</code>?
 
 <code>classic mode</code>
-1 or 0. If 1, [[classic-style adds]] are enabled.
+<code>1</code> or <code>0</code>. If <code>1</code>, [[classic-style adds]] are enabled.
