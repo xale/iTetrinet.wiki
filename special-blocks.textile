@@ -1,7 +1,7 @@
 The original TetriNET protocol defines the following special blocks and their effects:
 
 |_.#|_.special name|_.sample image|_.what it does|
-| 1 |addline|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_8.jpg!|adds one "garbage" line to the bottom of the target player's board; see [[generating garbage lines]]|
+| 1 |addline|. !http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_8.jpg!|adds one "garbage" line to the bottom of the target player's board; see [[generating garbage lines]]|
 | 2 |clearline|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_1.jpg!|removes the line at the bottom of the target player's board (the rest of the board is shifted down, and any specials in that line are discarded)|
 | 3 |nukefield|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_2.jpg!|completely clears the target player's board|
 | 4 |randomclear|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_3.jpg!|clears 10 random cells from the target player's board|
