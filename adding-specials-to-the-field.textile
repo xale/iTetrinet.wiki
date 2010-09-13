@@ -24,8 +24,8 @@ As such, iTetrinet uses an alternative method:
 ## otherwise:
 ### try the following 20 times:
 #### select a column at random
-#### if the column is empty, place a random special in the bottom row
-#### otherwise, abandon placing any further specials
+#### if the column is empty, place a random special in the bottom row; if not, continue trying
+### if 20 tries pass without success, abandon placing any further specials
 
 (A note: on a field with no non-special cells, and the bottom row almost completely filled with specials except for one column, both algorithms will only add the final special—and therefore complete an entire line of specials—approximately 82% of the time.)
 
