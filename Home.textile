@@ -7,3 +7,4 @@ Crap in the Tetrinet protocol that should be documented (or documented better):
 [[what the specials do]]
 [[game timers]]
 [[generating "garbage" lines]]
+[[classic mode]]
