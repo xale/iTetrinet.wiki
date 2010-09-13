@@ -1,4 +1,4 @@
-|_.special name|_.abbr|_.image|_.what it does|
+|_.special name|_.abbr|_.sample image|_.what it does|
 |addline|a|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_8.jpg!|adds one "garbage" line to the bottom of the target player's board; see [[generating garbage lines]]|
 |clearline|c|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_1.jpg!|removes the line at the bottom of the target player's board (the rest of the board is shifted down, and any specials in that line are discarded)|
 |nukefield|n|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_2.jpg!|completely clears the target player's board|
