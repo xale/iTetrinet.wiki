@@ -192,7 +192,7 @@ h2. Client Info Request:
 
 (Optional; not part of the protocol)
 
-A modified level-update message, this message is sent by some servers to a single client after that client connects. It is used as a request for the client's application info; see [[tetrinet protocol: client-to-server messages]]
+A modified level-update message, this message is sent by some servers to a single client after that client connects. It is used as a request for the client's application info; see [[tetrinet protocol: client-to-server messages|tetrinet protocol: client-to-server messages#Client Info]]
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 |\4=. (no arguments) |
