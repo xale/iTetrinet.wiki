@@ -61,4 +61,4 @@ Another string of 100 numbers, this time representing the frequency of specials:
 1 or 0. Not exactly sure what this does yet.
 
 <code>classic mode</code>
-1 or 0. If 1, the game uses "classic rules." See [[classic rules]] for more information.
+1 or 0. If 1, classic-style adds are enabled. See [[classic-style adds]] for more information.
