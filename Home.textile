@@ -6,6 +6,7 @@ Welcome to the iTetrinet wiki! I've mostly dedicated it to crap in the Tetrinet 
 [[what the specials do]]
 [[game timers]]
 [[generating garbage lines]]
+[[generating specials on fields]]
 [[classic mode]]
 [[same blocks mode]]
 
