@@ -1,0 +1,35 @@
+At the start of a game, the server will send the client a "newgame" message, which will look something like this:
+
+<pre><code>newgame 0 1 2 1 1 1 18 33333333333333555555555555552222222222222224444444444444466666666666666777777777777771111111111111111111111111111111111111111111111112222222222222222222234444444444444566666666666666678888889999999999 0 1ÿ</code></pre>
+
+Tetrifast servers will substitute seven asterisks <code>*******</code> for the <code>newgame</code>
+
+This string, which represents the game rules, breaks down as follows:
+
+<pre><code>newgame [starting stack height] [starting level] [lines per level] [level increment] [lines per special] [specials added] [special capacity] [block frequencies] [special frequencies] [average levels] [classic rules]</code></pre>
+
+The values have the following meanings:
+
+<code>starting stack height</code>
+The level of random "garbage" lines that should be present on each player's board when the game starts. See [[generating garbage lines|generating "garbage" lines]] for more information.
+
+<code>starting level</code>
+The level at which all players begin the game.
+
+<code>lines per level</code>
+The number of cleared lines required for a player to advance to the next level.
+
+<code>level increment</code>
+The number of levels a player advances when he or she completes the requisite number of lines, specified by <code>lines per level</code>.
+
+<code>lines per special</code>
+When a player clears this number of lines, a specials are added to the board.
+
+<code>specials added</code>
+The number of specials added to a player's board when he or she completes the requisite number of lines, specified by <code>lines per special</code>.
+
+<code>special capacity</code>
+The number of specials each player can hold in their queue at a given time. Specials picked up beyond this number are discarded.
+
+<code>block frequencies</code>
+This string of 100 numbers represents the frequency of occurrence for each of the different block types:
