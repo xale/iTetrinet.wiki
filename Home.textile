@@ -9,4 +9,4 @@ Welcome to the iTetrinet wiki! I've mostly dedicated it to details in the Tetrin
 [[generating garbage lines]]
 [[same blocks mode]]
 
-This information references the unofficial TetriNET "protocol page":http://www.tetrinet.us/staticpages/index.php?page=tnetproto, the "jetrix":http://jetrix.sourceforge.net/ "developer documentation":http://jetrix.sourceforge.net/dev-guide.php and the "GTetrinet":http://gtetrinet.sourceforge.net/index.html source code.
+This information references the unofficial TetriNET "protocol page":http://www.tetrinet.us/staticpages/index.php?page=tnetproto hosted by "tetrinet.us":http://www.tetrinet.us, the "jetrix":http://jetrix.sourceforge.net/ "developer documentation":http://jetrix.sourceforge.net/dev-guide.php and the "GTetrinet":http://gtetrinet.sourceforge.net/index.html source code.
