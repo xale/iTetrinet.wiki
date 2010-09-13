@@ -1,7 +1,6 @@
 In a game of Tetrinet, the following behaviors are governed by timers:
 
 |_.action|_{width:220px}.timer length|_{width:120px}.notes|
-|delay after game starts before first falling piece appears|not yet known|need to examine GTetrinet source|
+|delay after game starts before first falling piece appears|<code>0 ms</code>| |
 |delay after a piece "solidifies" (is added to the static part of the board) before the next piece appears|<code>1000 ms</code>|{background:#fff5f5}.no delay for a Tetrifast client|
 |interval of time for a piece to move down one line|<code>1005 - (current level * 10) ms</code>|minimum of <code>5 ms </code> |
-|delay between a player moving the falling piece and being able to move it again ("key repeat delay")|not yet known|need to examine GTetrinet source|
