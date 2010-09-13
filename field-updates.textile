@@ -12,5 +12,5 @@ An example fieldstring:
 Numbers represent normal, colored cells, (with zeroes being empty space) while letters represent [[special blocks]].
 
 The second, shorter form of field update is a partial update:
-<pre><code>#8f7g8g9g</code></pre>
+<code>#8f7g8g9g</code>
 The first character of a partial field update lies between ASCII <code>0x21</code> and <code>0x2F</code>.
