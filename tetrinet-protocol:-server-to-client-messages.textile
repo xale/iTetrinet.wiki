@@ -38,7 +38,7 @@ h2. Player Team:
 
 Sent to all clients except the client with the corresponding player whenever a player joins the game and identifies his or her team, and when a player changes his or her team.
 
-|_. arguments |_. type |_. values |_. meaning |
+|_{width:70px}. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>number</code> | integer | <code>1</code> - <code>6</code> | the number of the player whose team changed |
 | <code>team name</code> | string | | the name of the player's new team; may be blank (indicates "no team") |
 
