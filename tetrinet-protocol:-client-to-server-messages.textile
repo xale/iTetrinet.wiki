@@ -36,8 +36,18 @@ h2. Partyline Chat Message:
 
 <code>pline <sendernum> <message></code>
 
-Used to send partyline chat messages from the local player to the other players on the server. This message is usually echoed to all other connected clients, but many servers support the use of slash commands, (such as <code>/help</code> or <code>/list</code>) which are handled by the server and not echoed. Note that <code>/me</code> is <i>not</i> a server-side slash command; see "Partyline Action Message," below.
+Used to send partyline chat messages from the local player to the other players on the server. This message is usually echoed to all other connected clients, but many servers support the use of slash commands, (such as <code>/list</code> or <code>/whisper</code>) which are handled by the server and not echoed. Note that <code>/me</code> is <i>not</i> a server-side slash command; see "Partyline Action Message," below.
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the local player's player number |
 | <code>message</code> | string | | the contents of the message to send. may contain [[formatting characters|partyline formatting characters]] |
+
+h2. Partyline Chat Action:
+
+<code>plineact <sendernum> <action></code>
+
+Used to send partyline actions (messages beginning with <code>/me</code>, also known as emotes) from the local player to other players on the server. These messages should <i>not</i> contain the <code>/me</code> token.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the local player's player number |
+| <code>message</code> | string | | the message contents following the <code>/me</code> token |
