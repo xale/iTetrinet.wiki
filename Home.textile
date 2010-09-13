@@ -6,4 +6,5 @@ Crap in the Tetrinet protocol that should be documented (or documented better):
 [[chat channels]]
 [[what the specials do]]
 [[game timers]]
+[[generating garbage lines]]
 [[classic mode]]
