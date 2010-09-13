@@ -37,11 +37,11 @@ This string of 100 numbers represents the frequency of occurrence (each number b
 |number|block type|image|
 |1|line|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_1.jpg!|
 |2|square|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_2.jpg!|
-|3|'J'|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_3.jpg!|
-|4|'L'|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_4.jpg!|
-|5|'Z'|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_5.jpg!|
-|6|'S'|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_6.jpg!|
-|7|'T'|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_7.jpg!|
+|3|reverse-L|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_3.jpg!|
+|4|L|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_4.jpg!|
+|5|reverse-S|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_5.jpg!|
+|6|S|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_6.jpg!|
+|7|T|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_7.jpg!|
 
 <code>special frequencies</code>
 Another string of 100 numbers, this time representing the frequency of specials:
