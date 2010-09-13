@@ -32,7 +32,7 @@ Sent to all connected clients whenever a player leaves the server.
 |_. arguments |_. type |_. values |_. meaning |
 | <code>number</code> | integer | <code>1</code> - <code>6</code> | the number of the player leaving |
 
-h2. Player Team
+h2. Player Team:
 
 <code>team <number> <team name></code>
 
@@ -42,13 +42,13 @@ Sent to all clients except the client with the corresponding player whenever a p
 | <code>number</code> | integer | <code>1</code> - <code>6</code> | the number of the player whose team changed |
 | <code>team name</code> | string | | the name of the player's new team; may be blank (indicates "no team") |
 
-h2. Winlist
+h2. Winlist:
 
 <code>winlist <type><name>;<score> <type><name>;<score> ... <type><name>;<score></code>
 
 (Variable-length list of arguments, spaces between each set of three.)
 
-Sent to a single client immediately after that client connects, and to all clients after the end of a game. Specifies the list of players and teams that hold the highest scores on this server.
+Sent to a single client immediately after that client connects, and to all clients after the end of a game. Specifies the list of players and teams that hold the highest scores on the server.
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>type</code> | char | <code>t</code> or <code>p</code> | specifies whether the entry is a team (<code>t</code>) or a player (<code>p</code>) |
