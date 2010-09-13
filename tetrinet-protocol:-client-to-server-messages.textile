@@ -60,3 +60,14 @@ Used to send a game message (i.e., a message entered in the chat field underneat
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>message</code> | string | | the contents of the chat message, perhaps with the local player's nickname appended in front |
+
+h1. Gameplay
+
+h2. Start/Stop Game:
+
+<code>startgame <state> <playernum></code>
+
+Used to start a new game, or stop a game in progress. Servers will only respond to this message if it is sent by the channel operator, i.e., the connected player with the smallest player number.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>state</code> | boolean | <code>1</code> or <code> 0</code> | indicates whether the game should be started or stopped: <code>1</code> signifies "start game," <code>0</code> signifies "stop game" |
