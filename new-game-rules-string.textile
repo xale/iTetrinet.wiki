@@ -16,9 +16,9 @@ or
 | <code>starting height</code> | integer | ≥<code>0</code> | the number of [[garbage lines|generating garbage lines]] that should be present at the bottom of each player's field when the game starts |
 | <code>starting level</code> | integer | ≥<code>1</code> | the level at which all players begin the game |
 | <code>lines per level</code> | integer | ≥<code>1</code> | the number of lines a player must clear to advance to the next level |
-| <code>level increment</code> | integer | ≥<code>1</code> | the number of levels a player advances when he or she completes the requisite number of lines |
+| <code>level increment</code> | integer | ≥<code>0</code> | the number of levels a player advances when he or she completes the requisite number of lines |
 | <code>lines per special</code> | integer | ≥<code>1</code> | the number of lines a player must clear before [[specials are added|adding specials to the field]] to his or her field |
-| <code>specials added</code> | integer | ≥<code>1</code> | the number of specials added to a player's board when he or she completes the requisite number of lines |
+| <code>specials added</code> | integer | ≥<code>0</code> | the number of specials added to a player's board when he or she completes the requisite number of lines |
 | <code>special capacity</code> | integer | ≥<code>1</code> | the number of specials a player can hold in his or her queue at a given time. specials collected beyond this number are discarded |
 | <code>block frequencies</code> | string of 100 integers | <code>1</code> - <code>7</code> | the frequency of occurrence (each number being 1%) of each of the different [[block types]] |
 | <code>special frequencies</code> | string of 100 integers | <code>1</code> - <code>9</code> | the frequency of occurrence of each of the different [[special blocks]] |
