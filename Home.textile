@@ -1,6 +1,4 @@
-Welcome to the iTetrinet wiki!
-
-Crap in the Tetrinet protocol that should be documented (or documented better):
+Welcome to the iTetrinet wiki! I've mostly dedicated it to crap in the Tetrinet protocol that should be documented, (or documented better) such as:
 [[connecting to a server]]
 [[new game rules string]]
 [[chat channels]]
@@ -8,3 +6,5 @@ Crap in the Tetrinet protocol that should be documented (or documented better):
 [[game timers]]
 [[generating garbage lines]]
 [[classic mode]]
+
+This information references the unofficial protocol page, found "here":http://www.tetrinet.us/staticpages/index.php?page=tnetproto, and the "GTetrinet":http://gtetrinet.sourceforge.net/index.html source code.
