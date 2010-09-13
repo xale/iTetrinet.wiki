@@ -6,12 +6,10 @@ Tetrifast servers will substitute seven asterisks <code>*******</code> for the <
 
 This string, which represents the game rules, breaks down as follows:
 
-<pre><code>newgame [starting stack height] [starting level] [lines per level] [level increment] [lines per special] [specials added] [special capacity] [block frequencies] [special frequencies] [average levels] [classic rules](terminator)</code></pre>
+<pre><code>newgame <starting stack height> <starting level> <lines per level> <level increment> <lines per special> <specials added> <special capacity> <block frequencies> <special frequencies> <average levels> <classic rules></code></pre>
 
-The values have the following meanings:
-
-<code>starting stack height</code>
-The level of random "garbage" lines that should be present on each player's board when the game starts. See [[generating garbage lines]] for more information.
+|_. argument |_. type |_. values |_. meaning |
+| <code>starting stack height</code> | integer | <code>≥0</code> | the level of random [["garbage" lines|generating garbage lines]] that should be present on each player's board when the game starts |
 
 <code>starting level</code>
 The level at which all players begin the game.
