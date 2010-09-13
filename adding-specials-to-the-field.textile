@@ -6,6 +6,20 @@ The algorithm for adding these special blocks to the field is a bit complicated,
 ## try the following 20 times:
 ### select a column of the board at random
 ### starting at the top of the board, check each cell in the selected column until we find a filled cell or the bottom of the board
-## if we found a filled cell, or reached the bottom of the board in 20 tries or less:
+## if, after 20 tries, we fail to find an empty column (a.k.a. the bottom of the board) or a column whose highest cell is a non-special, abandon adding any more specials
+## otherwise, add a random special above at the bottom of the empty column, or above the non-special cell
+# if there are non-special cells on the board:
+## choose one of the non-special cells at random, and replace it with a random special
 
-(FIXME: finish)
+As you may have noticed, there are some... oddities... in this method. First off, there is absolutely no reason to check for columns with non-special cells in them in the "no non-specials found" branch; we wouldn't be in that branch if any such column existed. Secondly, there is a (somewhat remote) possibility that, even when there are empty columns present on the board, that branch may not add any specials to the board; I have chosen to replicate this chance, however, for consistency's sake.
+
+As such, iTetrinet uses an alternative method:
+(The arrangement of the actual code is also different, and is reflected here)
+# if there are non-special filled cells on the field:
+## select a non-special cell at random, and replace it with a random special
+# otherwise:
+## select an column at random
+### if the column is empty, place a random special in the bottom row
+### otherwise, abandon placing any further specials
+
+(A note: on a field with no non-special cells, and the bottom row almost completely filled with specials except for one column, this algorithm will only add the final special—and therefore complete the line—approximately 82% of the time.)
