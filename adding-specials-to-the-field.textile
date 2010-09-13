@@ -30,8 +30,10 @@ As such, iTetrinet uses an alternative method:
 (A note: on a field with no non-special cells, and the bottom row almost completely filled with specials except for one column, this algorithm will only add the final special—and therefore complete the line—approximately 82% of the time.)
 
 A sample implementation of iTetrinet's method, in C, using BSD's <code>random()</code> (note that in iTetrinet, the field is indexed from bottom-to-top, i.e., row 0 is the bottom row):
-<pre><code>void add_specials(int specials_count)
+<pre><code>// Add specials to this field
+void add_specials(int specials_count)
 {
+    // Count the number of non-special filled cells on the board
     int non_special_cells = 0;
     char cell;
     for (int row = 0; row < NUM_ROWS; row++)
@@ -43,24 +45,34 @@ A sample implementation of iTetrinet's method, in C, using BSD's <code>random()<
                 non_special_cells++;
         }
     }
+    // Attempt to add the specified number of specials
     for (int specials_added = 0; specials_added < specials_count; specials_added++)
     {
+        // If there are non-special cells on the board, replace one at random with a special
         if (non_special_cells > 0)
         {
+            // Choose a random number of cells to pass over before dropping the special
             int cells_left = random() % non_special_cells;
+            // Iterate over the board
             for (int row = 0; row < NUM_ROWS; row++)
             {
                 for (int column = 0; column < NUM_COLUMNS; column++)
                 {
+                    // If this is a non-special cell, check whether to add the special
                     cell = field_contents[row][column];
                     if ((cell > 0) && (cell < NUM_CELL_COLORS))
                     {
+                        // If we have skipped the predetermined number of cells, add the special
                         if (cells_left == 0)
                         {
+                            // Replace the cell with a random special
                             field_contents[row][column] = random_special(special_frequencies);
+                            // Decrement the number of non-special cells remaining
                             non_special_cells--;
+                            // Jump to the next iteration of the special-adding loop
                             goto next_special;
                         }
+                        // Haven't reached the predetermined number of cells yet
                         cells_left--;
                     }
                 }
@@ -68,25 +80,32 @@ A sample implementation of iTetrinet's method, in C, using BSD's <code>random()<
         }
         else
         {
+            // Make 20 attempts to find an empty column
             int tries;
             for (tries = 0; tries < 20; tries++)
             {
+                // Choose a random column
                 int row, column = random() % NUM_COLUMNS;
+                // Check if the column is empty
                 for (row = 0; row < NUM_ROWS; row++)
                 {
                     if (field_contents[row][column] > 0)
                         break;
                 }
+                // If the column was empty, add the new special
                 if (row < NUM_ROWS)
                 {
+                    // Add the new special to the bottom row
                     field_contents[0][column] = random_special(special_frequencies);
+                    // Go to the next iteration of the special-adding loop
                     goto next_special;
                 }
             }
+            // If we've tried 20 times and not found an empty column, abandon adding more specials
             if (tries == 20)
-                goto abandon;
+                goto abort;
         }
         next_special:
     }
-    abandon:
+    abort:
 }</code></pre>
