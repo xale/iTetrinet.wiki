@@ -2,6 +2,7 @@ Welcome to the iTetrinet wiki! I've mostly dedicated it to details in the Tetrin
 [[tetrinet protocol: server-to-client messages]]
 [[tetrinet protocol: client-to-server messages]]
 [[chat channels]]
+[[partyline formatting characters]]
 [[new game rules string]]
 [[game timers]]
 [[field updates]]
