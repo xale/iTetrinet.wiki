@@ -1,0 +1,14 @@
+Under certain circumstances, (specifically, the "addline" special, classic-mode line adds, and for the creation of a board with a non-zero initial stack size) you will need to generate lines of "random garbage" to add to the board. The gTetrinet source code, which claims in a comment to be imitating the official Tetrinet client behavior, uses this algorithm:
+
+1. At random, set each cell in the row to contain a colored block or empty space.
+2. To ensure there is at least one empty cell, randomly select a cell in the row and set it to empty.
+
+Note that this algorithm *can* result in a completely empty row.
+
+Example implementation (in C, using BSD random(); substitute your favorite language and RNG):
+<pre><code>for (int i = 0; i < NUM_COLUMNS; i++)
+{
+    board_contents[row][i] = random() % (NUM_CELL_COLORS + 1);
+}
+board_contents[row][random() % NUM_COLUMNS] = 0;
+</code></pre>
