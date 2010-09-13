@@ -6,7 +6,7 @@ Tetrifast servers will substitute seven asterisks <code>*******</code> for the <
 
 This string, which represents the game rules, breaks down as follows:
 
-<pre><code>newgame [starting stack height] [starting level] [lines per level] [level increment] [lines per special] [specials added] [special capacity] [block frequencies] [special frequencies] [average levels] [classic rules]</code></pre>
+<pre><code>newgame [starting stack height] [starting level] [lines per level] [level increment] [lines per special] [specials added] [special capacity] [block frequencies] [special frequencies] [average levels] [classic rules](terminator)</code></pre>
 
 The values have the following meanings:
 
