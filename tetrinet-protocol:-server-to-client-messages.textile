@@ -44,16 +44,16 @@ Sent to all clients when a player identifies or changes his or her team name.
 
 h2. Winlist
 
-<code>winlist <type><name>;<wins> <type><name>;<wins> ... <type><name>;<wins></code>
+<code>winlist <type><name>;<score> <type><name>;<score> ... <type><name>;<score></code>
 
 (Variable-length list of arguments, spaces between each set of three.)
 
-Sent to a single client immediately after that client connects, and to all clients after the end of a game. Specifies the list of players and teams that hold the highest number of wins on this server.
+Sent to a single client immediately after that client connects, and to all clients after the end of a game. Specifies the list of players and teams that hold the highest scores on this server.
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>type</code> | char | <code>t</code> or <code>p</code> | specifies whether the entry is a team (<code>t</code>) or a player (<code>p</code>) |
 | <code>name</code> | string | | the name of the player or team |
-| <code>wins</code> | integer | | the number of wins |
+| <code>score</code> | integer | | the player's or team's score |
 
 h1. Player Communication
 
