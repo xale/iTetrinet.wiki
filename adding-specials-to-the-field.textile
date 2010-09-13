@@ -1,4 +1,4 @@
-When the player completes a certain number of lines, specified by the server [[at the beginning of the game|new game rules string]], a number of [[special blocks|what the specials do]] are added to his or her field, to be collected when the player completes the lines they appear on.
+When the player completes a certain number of lines, specified by the server [[at the beginning of the game|new game rules string]], a number of [[special blocks]] are added to his or her field, to be collected when the player completes the lines they appear on.
 
 The algorithm for adding a special block to the field is a bit complicated, and very poorly documented. The GTetrinet source, which claims to imitate the behavior of the original TetiNET client, does this:
 # for each special we wish to add to the board:
