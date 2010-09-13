@@ -136,13 +136,13 @@ Sent to all clients (<i>excluding</i> the sender) whenever a player completes mu
 
 |_. arguments |_. type |_{width:70px}. values |_. meaning |
 | <code>numlines</code> | char | <code>1</code>, <code>2</code>, or <code>4</code> | the number of lines added to field <i>(not necessarily the same as the number of lines cleared)</i> |
-| <code>sendernum</code> | integer | <code>0</code> - <code>6</code> | the number of the player who cleared the lines (<code>0</code> indicates lines added to everyone's board by the server) |
+| <code>sendernum</code> | integer | <code>0</code> - <code>6</code> | the number of the player who cleared the lines (<code>0</code> indicates lines added to everyone's fields by the server) |
 
 h2. Player Lost:
 
 <code>playerlost <playernum></code>
 
-Sent to all clients (<i>including</i> the player in question) when a player's board fills up and he or she loses the game in progress.
+Sent to all clients (<i>including</i> the player in question) when a player's field fills up and he or she loses the game in progress.
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>playernum</code> | integer | <code>1</code> - <code>6</code> | the number of the player who has lost the game |
