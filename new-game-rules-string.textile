@@ -8,7 +8,7 @@ This string, which represents the game rules, breaks down as follows:
 
 <pre><code>newgame <starting height> <starting level> <lines per level> <level increment> <lines per special> <specials added> <special capacity> <block frequencies> <special frequencies> <average levels> <classic rules></code></pre>
 
-|_{width:110px}. argument |_. type |_{width:45px}. values |_. meaning |
+|_{width:115px}. argument |_. type |_{width:45px}. values |_. meaning |
 | <code>starting height</code> | integer | <code>≥0</code> | the number of [[garbage lines|generating garbage lines]] that should be present at the bottom of each player's board when the game starts |
 
 <code>starting level</code>
