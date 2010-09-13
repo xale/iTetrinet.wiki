@@ -12,4 +12,20 @@ An example fieldstring:
 
 The second, shorter form of field update is a partial update:
 <code>#8f7g8g9g</code>
-The first character of a partial field update lies between ASCII <code>0x21</code> and <code>0x2F</code>.
+The first character of a partial field update lies between ASCII <code>0x21</code> and <code>0x2F</code>. These values correspond to a color of cell, or type of special block:
+|_.character |_. ASCII code |_. cell type |_. sample image |
+| <code>!</code> | <code>33</code>/<code>0x21</code> | empty | |
+| <code>"</code> | <code>34</code>/<code>0x22</code> | blue cell | |
+| <code>#</code> | <code>35</code>/<code>0x23</code> | yellow cell | |
+| <code>$</code> | <code>36</code>/<code>0x24</code> | green cell | |
+| <code>%</code> | <code>37</code>/<code>0x25</code> | purple cell | |
+| <code>&</code> | <code>38</code>/<code>0x26</code> | red cell | |
+| <code>'</code> | <code>39</code>/<code>0x27</code> | add line | |
+| <code>(</code> | <code>40</code>/<code>0x28</code> | clear line | |
+| <code>)</code> | <code>41</code>/<code>0x29</code> | nuke field | |
+| <code>*</code> | <code>42</code>/<code>0x2A</code> | random clear | |
+| <code>+</code> | <code>43</code>/<code>0x2B</code> | switchfield | |
+| <code>,</code> | <code>44</code>/<code>0x2C</code> | clear specials | |
+| <code>-</code> | <code>45</code>/<code>0x2D</code> | gravity | |
+| <code>.</code> | <code>46</code>/<code>0x2E</code> | quakefield | |
+| <code>/</code> | <code>47</code>/<code>0x2F</code> | block bomb | |
