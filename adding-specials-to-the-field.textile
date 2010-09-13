@@ -1,28 +1,31 @@
 When the player completes a certain number of lines, specified by the server [[at the beginning of the game|new game rules string]], a number of [[special blocks|what the specials do]] are added to his or her field, to be collected when the player completes the lines they appear on.
 
 The algorithm for adding a special block to the field is a bit complicated, and very poorly documented. The GTetrinet source, which claims to imitate the behavior of the original TetiNET client, does this:
-# count the number of filled cells on the field that do not contain specials
-# if the number of non-special filled cells is 0 (i.e., the board is empty, or contains only specials):
-## try the following 20 times:
-### select a column of the board at random
-### starting at the top of the board, check each cell in the selected column until we find a filled cell or the bottom of the board
-## if, after 20 tries, we fail to find an empty column (a.k.a. the bottom of the board) or a column whose highest cell is a non-special, abandon adding any more specials
-## otherwise, add a random special above at the bottom of the empty column, or above the non-special cell
-# if there are non-special cells on the board:
-## choose one of the non-special cells at random, and replace it with a random special
+# for each special we wish to add to the board:
+## count the number of filled cells on the field that do not contain specials
+## if the number of non-special filled cells is 0 (i.e., the board is empty, or contains only specials):
+### try the following 20 times:
+#### select a column of the board at random
+#### starting at the top of the board, check each cell in the selected column until we find a filled cell or the bottom of the board
+### if, after 20 tries, we fail to find an empty column (a.k.a. the bottom of the board) or a column whose highest cell is a non-special, abandon adding any more specials
+### otherwise, add a random special above at the bottom of the empty column, or above the non-special cell
+## if there are non-special cells on the board:
+### choose one of the non-special cells at random, and replace it with a random special
 
-As you may have noticed, there are some... oddities... in this method. First off, there is absolutely no reason to check for columns with non-special cells in them in the "no non-specials found" branch; we wouldn't be in that branch if any such column existed. Secondly, there is a (somewhat remote) possibility that, even when there are empty columns present on the board, that branch may not add any specials to the board; I have chosen to replicate this chance, however, for consistency's sake, as iTetrinet would otherwise spawn slightly more specials than other clients.
+As you may have noticed, there are some... oddities... in this method. First off, there is absolutely no reason to check for columns with non-special cells in them in the "no non-specials found" branch; we wouldn't be in that branch if any such column existed. Secondly, there is a (somewhat remote) possibility that, even when there are empty columns present on the board, that branch may not add any specials to the board; I have chosen to replicate this chance, however, for consistency's sake, as iTetrinet would otherwise spawn slightly more specials than other clients. (It also inefficiently re-counts the number of non-special cells on the board for each iteration through the loop, but that's merely a speed concern.)
 
 As such, iTetrinet uses an alternative method:
 (The arrangement of the actual code is also different, and is reflected here)
 # count the number of non-special cells on the field
-# if there are non-special filled cells on the field:
-## select a non-special cell at random, and replace it with a random special
-# otherwise:
-## try the following 20 times:
-### select a column at random
-### if the column is empty, place a random special in the bottom row
-### otherwise, abandon placing any further specials
+# for each special we wish to add to the board:
+## if there are non-special filled cells on the field:
+### select a non-special cell at random, and replace it with a random special
+### decrement the count of non-special cells on the board
+## otherwise:
+### try the following 20 times:
+#### select a column at random
+#### if the column is empty, place a random special in the bottom row
+#### otherwise, abandon placing any further specials
 
 (A note: on a field with no non-special cells, and the bottom row almost completely filled with specials except for one column, this algorithm will only add the final special—and therefore complete the line—approximately 82% of the time.)
 
