@@ -23,3 +23,6 @@ As such, iTetrinet uses an alternative method:
 ### otherwise, abandon placing any further specials
 
 (A note: on a field with no non-special cells, and the bottom row almost completely filled with specials except for one column, this algorithm will only add the final special—and therefore complete the line—approximately 82% of the time.)
+
+A sample implementation of iTetrinet's method, in C, using BSD's <code>random()</code>:
+<pre><code></code></pre>
