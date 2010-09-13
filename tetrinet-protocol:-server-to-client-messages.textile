@@ -188,6 +188,6 @@ Sent to a single client when it attempts to connect to a server, as an error mes
 
 h2. Heartbeat:
 
-(Not part of the protocol)
+(Optional; not part of the protocol)
 
 A blank message (just a terminator character) sent to all clients periodically to keep the connection open. No action is required, but clients will probably want to send a heartbeat of their own, to keep the server's read socket open.
