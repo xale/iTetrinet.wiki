@@ -7,5 +7,6 @@ Welcome to the iTetrinet wiki! I've mostly dedicated it to crap in the Tetrinet 
 [[game timers]]
 [[generating garbage lines]]
 [[classic mode]]
+[[same blocks mode]]
 
 This information references the unofficial protocol page, found "here":http://www.tetrinet.us/staticpages/index.php?page=tnetproto, and the "GTetrinet":http://gtetrinet.sourceforge.net/index.html source code.
