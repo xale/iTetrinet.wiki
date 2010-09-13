@@ -36,3 +36,5 @@ A partial update can contain more than one of the characters in this list, and w
 Characters other than these correspond to coordinates on the board, indexed in in column-row order, left-to-right and top-to-bottom, with the ASCII character <code>'3'</code> (<code>0x33</code>, decimal <code>51</code>) representing <code>0</code>, and characters with higher ASCII values representing higher indexes (note that this means that the letters will always be uppercase.)
 
 !http://xale.acm.jhu.edu/images/tetrinet-board-indexes.png!
+
+To apply a partial update to a field, simply fill the cell at each pair of coordinates with the last cell type encountered in the string.
