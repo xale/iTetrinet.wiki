@@ -6,7 +6,9 @@ h2. Player Number:
 
 <code>playernum <number></code> or <code>)#)(!@(*3 <number></code>
 
-Sent to a single client immediately after that client connects. Specifies the connecting player's player number. The first format is used by the original TetriNET protocol, and the second by the newer Tetrifast protocol.
+(The first format is used by the original TetriNET protocol, and the second by the newer Tetrifast protocol.)
+
+Sent to a single client immediately after that client connects, and to any number of clients whenever the server wishes to rearrange the ordering of its connected clients. Specifies the client's "player number", where <code>1</code> is the channel operator, who can start, stop, pause and resume games.
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>number</code> | integer | <code>1</code> - <code>6</code> | the player number for the new client's player |
@@ -157,6 +159,12 @@ Sent to all players when all but one player has lost the current game, leaving o
 h2. Pause Game:
 
 <code>pause <state> <playernum></code>
+
+Sent to a single client immediately after an <code>ingame</code> message to indicate whether or not the game in-progress when that client joins is paused, and to all connected clients (including the client that originally sent the pause request) whenever the game is paused or resumed.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+
+| <code>playernum</code> | integer | <code>1</code> - <code>6</code> | the number of the player requesting that the game be paused or resumed. should always be 1, since non-operator players cannot pause the game |
 
 h2. End Game:
 
