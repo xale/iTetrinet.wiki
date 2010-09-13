@@ -61,7 +61,7 @@ h2. Partyline Chat Message:
 
 <code>pline <sendernum> <message></code>
 
-Sent to all players (except the original message sender) whenever a chat message is sent to the partyline (the main chat window.)
+Sent to all players (<i>excluding</i> the original message sender) whenever a chat message is sent to the partyline (the main chat window.)
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>sendernum</code> | integer | <code>0</code> - <code>6</code> | the player number of the message sender (<code>0</code> indicates messages sent by the server) |
