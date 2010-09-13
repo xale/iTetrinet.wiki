@@ -3,6 +3,6 @@
 |2|square or O|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_2.jpg!|
 |3|left-L or J|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_3.jpg!|
 |4|right-L|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_4.jpg!|
-|5|left-Z|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_5.jpg!|
-|6|right-Z or S|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_6.jpg!|
+|5|right-Z|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_5.jpg!|
+|6|left-Z or S|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_6.jpg!|
 |7|half-cross or T|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_7.jpg!|
