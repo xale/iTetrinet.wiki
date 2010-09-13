@@ -117,15 +117,24 @@ h2. Special Used:
 
 <code>sb <targetnum> <specialtype> <sendernum></code>
 
-Sent to all clients (except the sender of the special) whenever a special block is used.
+Sent to all clients (except the sender of the special) whenever a [[special block|special blocks]] is used.
 
-h2. Classic-Style Add Lines:
+|_. arguments |_. type |_. values |_. meaning |
+| <code>targetnum</code> | integer | <code>0</code> - <code>6</code> | the number of the player who is the target of the special (<code>0</code> indicates all players) |
+| <code>specialtype</code> | char | <code>a</code>, <code>b</code>, <code>c</code>, <code>g</code>, <code>n</code>, <code>o</code>, <code>q</code>, <code>r</code>, or <code>s</code> | the type of special used (see [[special blocks]]) |
+| <code>sendernum</code> | integer | <code>0</code> - <code>6</code> | the number of the player who sent the special (<code>0</code> indicates specials sent by the server, which is unusual, but possible.) |
 
-<code>sb <targetnum> cs<numlines> 0</code>
+h2. Classic-Style Add-Lines:
 
-(A minor variation of the "special used" message, above.)
+<code>sb 0 cs<numlines> <sendernum></code>
 
-Sent to all clients whenever a [[classic-style add|classic-style adds]] occurs.
+(A minor variation of the "Special Used" message, above.)
+
+Sent to all clients (except the sender) whenever a player completes multiple lines in a game with "classic mode" enabled, (see [[new game rules string]]) triggering a [[classic-style add|classic-style adds]]. The <code>targetnum</code> argument should always be <code>0</code>, since classic-style adds affect all players except the sender.
+
+|_. arguments |_. type |_{width:70px}. values |_. meaning |
+| <code>numlines</code> | char | <code>1</code>, <code>2</code>, or <code>4</code> | the number of lines added to field (<i>not necessarily the same as the number of lines cleared</i>) |
+| <code>sendernum</code> | integer | <code>0</code> - <code>6</code> | the number of the player who cleared the lines (<code>0</code> indicates lines added to everyone's board by the server) |
 
 h2. Player Lost:
 
