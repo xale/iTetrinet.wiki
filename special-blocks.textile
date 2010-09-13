@@ -13,4 +13,4 @@ The original TetriNET protocol defines the following special blocks and their ef
 
 The number in the first column represents the code used by the [[new game rules string]] in specifying the frequencies of the specials, while the letter in the second column represents the <code>char</code> value of the special used in [[field updates]], and for the internal representation of the cell in most clients.
 
-Note: lines cleared or removed as the result of a player using a special are _not_ counted toward the player's count of lines cleared, and specials in the cleared lines are not added to the player's queue.
+Note: lines cleared or removed as the result of a player using a special are *not* counted toward the player's count of lines cleared, and specials in the cleared lines are not added to the player's queue.
