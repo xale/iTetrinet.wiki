@@ -1,0 +1,10 @@
+If the server has enabled "classic mode", (one of the arguments to the [[new game rules string]]) then whenever a player clears multiple lines simultaneously, he or she triggers a "classic-style add." Classic-style adds, like the addline [[special block|special blocks]], adds lines to the bottom of players' fields, pushing the rest of the field contents up. Unlike addlines, classic-style adds target _all_ other players, rather than just one, can add more than one line at a time, and use a different algorithm for generating the contents of the lines.
+
+|_. number of lines cleared |_. lines added to other players |
+| 2 | 1 |
+| 3 | 2 |
+| 4 | 4 |
+
+Garbage-line generation algorithm:
+# fill the line with random, non-empty, non-special cells
+# choose a single column at random, and clear it
