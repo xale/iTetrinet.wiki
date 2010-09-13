@@ -186,8 +186,22 @@ Sent to a single client when it attempts to connect to a server, as an error mes
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>reason</code> | string | | an error message detailing why the server has refused the client's connection |
 
+h2. Client Info Request:
+
+<code>lvl 0 0</code>
+
+(Optional; not part of the protocol)
+
+A modified level-update message, this message is sent by some servers to a single client after that client connects. It is used as a request for the client's application info; see [[tetrinet protocol: client-to-server messages#Client Info]]
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+|\4=. (no arguments) |
+
 h2. Heartbeat:
 
 (Optional; not part of the protocol)
 
 A blank message (just a terminator character) sent to all clients periodically to keep the connection open. No action is required, but clients will probably want to send a heartbeat of their own, to keep the server's read socket open.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+|\4=. (no arguments) |
