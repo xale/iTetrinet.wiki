@@ -5,7 +5,7 @@ Welcome to the iTetrinet wiki! I've mostly dedicated it to details in the Tetrin
 [[new game rules string]]
 [[game timers]]
 [[adding specials to the field]]
-[[what the specials do]]
+[[special blocks]]
 [[generating garbage lines]]
 [[classic-style adds]]
 [[same blocks mode]]
