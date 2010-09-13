@@ -93,7 +93,7 @@ void add_specials(int specials_count)
                         break;
                 }
                 // If the column was empty, add the new special
-                if (row < NUM_ROWS)
+                if (row == NUM_ROWS)
                 {
                     // Add the new special to the bottom row
                     field_contents[0][column] = random_special(special_frequencies);
