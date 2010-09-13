@@ -1,4 +1,4 @@
-Welcome to the iTetrinet wiki! I've mostly dedicated it to crap in the Tetrinet protocol that should be documented, (or documented better) such as:
+Welcome to the iTetrinet wiki! I've mostly dedicated it to details in the Tetrinet protocol that should be documented, (or documented better) such as:
 [[connecting to a server]]
 [[chat channels]]
 [[disconnecting from a server]]
