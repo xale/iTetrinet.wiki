@@ -6,9 +6,9 @@ Under certain circumstances, (specifically, the "addline" special, classic-mode 
 Note that this algorithm *can* result in a completely empty row.
 
 Example implementation (in C, using BSD's random(); substitute your favorite language and RNG):
-<pre><code>for (int i = 0; i < NUM_COLUMNS; i++)
+<pre><code>for (int column = 0; column < NUM_COLUMNS; column++)
 {
-    board_contents[row][i] = random() % (NUM_CELL_COLORS + 1);
+    board_contents[row][column] = random() % (NUM_CELL_COLORS + 1);
 }
 board_contents[row][random() % NUM_COLUMNS] = 0;
 </code></pre>
