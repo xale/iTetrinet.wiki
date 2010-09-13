@@ -107,7 +107,7 @@ h2. Send Classic-Style Add-Lines:
 Sent when the local player completes multiple lines simultaneously in a game with "classic mode" enabled, (see [[new game rules string]]) triggering a [[classic-style add|classic-style adds]]. The <code>targetnum</code> field of the message should always be <code>0</code>, since classic-style adds affect all players except the sender.
 
 |_. arguments |_. type |_{width:70px}. values |_. meaning |
-| <code>numlines</code> | char | <code>1</code>, <code>2</code>, or <code>4</code> | the number of lines added to other players' fields; one line is sent if the local player clears two lines, two if three lines are cleared, and four if a full four lines is cleared |
+| <code>numlines</code> | char | <code>1</code>, <code>2</code>, or <code>4</code> | the number of lines added to other players' fields; see [[classic-style adds]] |
 | <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the local player's player number |
 
 h2. Player Lost:
