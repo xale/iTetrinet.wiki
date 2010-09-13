@@ -163,4 +163,4 @@ h2. No Connecting:
 
 <code>noconnecting <reason></code>
 
-h2: Heartbeat:
+h2. Heartbeat:
