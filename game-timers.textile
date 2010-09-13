@@ -1,7 +1,7 @@
 In a game of Tetrinet, the following behaviors are governed by time:
 
-|_.action|_.time|_.notes|
+|_.action|_{width:200px}.time|_{width:120px}.notes|
 |delay after game starts before spawning first falling block|not yet known|need to examine gTetrinet source|
-|delay after a piece "solidifies" (is added to the static part of the board) before the next piece begins falling|1000 ms|0 ms for a Tetrifast client|
-|interval of time for a piece to move down one line|{width:200px}.1005 - (<code>current level</code> * 10) ms|minimum of 5 ms|
-|delay between a player moving the falling piece and being able to move it again ("key repeat delay")|not yet known|need to examine gTetrinet source| 
+|delay after a piece "solidifies" (is added to the static part of the board) before the next piece appears|1000 ms|{background:#fff5f5}.no delay for a Tetrifast client|
+|interval of time for a piece to move down one line|1005 - (<code>current level</code> * 10) ms|minimum of 5 ms|
+|delay between a player moving the falling piece and being able to move it again ("key repeat delay")|not yet known|need to examine gTetrinet source|
