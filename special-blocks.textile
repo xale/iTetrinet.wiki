@@ -2,7 +2,7 @@ The original TetriNET protocol defines the following special blocks and their ef
 
 |_.#|_.char|_.special name|_.sample image|_.effect|
 |<code>1</code>|<code>a</code>|addline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_8.jpg!|adds one [[garbage line|generating garbage lines]] to the bottom of the target player's field|
-|<code>2</code>|<code>c</code>|clearline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_1.jpg!|removes the line at the bottom of the target player's field (the rest of the field is shifted down, and any specials in that line are discarded)|
+|<code>2</code>|<code>c</code>|clearline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_1.jpg!|removes the line at the bottom of the target player's field (the rest of the field is shifted down)|
 |<code>3</code>|<code>n</code>|nukefield|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_2.jpg!|completely clears the target player's field|
 |<code>4</code>|<code>r</code>|randomclear|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_3.jpg!|clears 10 random cells from the target player's field|
 |<code>5</code>|<code>s</code>|switchfield|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_4.jpg!|swaps your field with the target player's|
@@ -12,3 +12,5 @@ The original TetriNET protocol defines the following special blocks and their ef
 |<code>9</code>|<code>o</code>|blockbomb|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_8.jpg!|destroys all blockbomb blocks on the target player's field, and randomly scatters around the field the 8 blocks (in a 3x3 area) surrounding each one|
 
 The number in the first column represents the code used by the [[new game rules string]] in specifying the frequencies of the specials, while the letter in the second column represents the <code>char</code> value of the special used in [[field updates]], and for the internal representation of the cell in most clients.
+
+Note: lines cleared or removed as the result of a player using a special are _not_ counted toward the player's count of lines cleared, and specials in the cleared lines are not added to the player's queue.
