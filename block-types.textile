@@ -1,4 +1,4 @@
-|_.new-game-string value|_.block type|_.image|
+|_.[[new-game-string|new game rules string]] value|_.block type|_.image|
 |1|line or I|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_1.jpg!|
 |2|square or O|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_2.jpg!|
 |3|reverse-L or J|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_3.jpg!|
