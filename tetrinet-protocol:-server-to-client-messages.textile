@@ -160,7 +160,7 @@ h2. Pause/Resume Game:
 
 <code>pause <state></code>
 
-Sent to a single client immediately after an <code>ingame</code> message to indicate whether or not the game in-progress when that client joins is paused, and to all connected clients (including the client that originally sent the pause request) whenever the game is paused or resumed. Note that unlike the client-to-server version, (see [[client-to-server messages]]) this message does not include a player number.
+Sent to a single client immediately after an <code>ingame</code> message to indicate whether or not the game in-progress when that client joins is paused, and to all connected clients (including the client that originally sent the pause request) whenever the game is paused or resumed. Note that unlike the client-to-server version, (see [[tetrinet protocol: client-to-server messages]]) this message does not include a player number.
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>state</code> | boolean | <code>1</code> or <code>0</code> | the "pause state" of the game: <code>1</code> indicates pause, <code>0</code> indicates resume |
