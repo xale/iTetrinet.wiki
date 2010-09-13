@@ -1,0 +1,7 @@
+The field update message, which is identical for both the server-to-client and client to server versions, has the following format:
+
+<code>f <playernum> <fieldstring></code>
+
+|_. arguments |_. type |_. values |_. meaning |
+| <code>playernum</code> | integer | <code>1</code> - <code>6</code> | the number of the player to whom the field update applies |
+| <code>fieldstring</code> | string | see below | the contents of the player's field, or a partial field update |
