@@ -1,6 +1,6 @@
 Welcome to the iTetrinet wiki! I've mostly dedicated it to details in the Tetrinet protocol that should be documented, (or documented better) such as:
 [[tetrinet protocol: server-to-client messages]]
-[[tetrinet protocol: client-to-server messages]]
+[[tetrinet pr otocol: client-to-server messages]]
 [[chat channels]]
 [[new game rules string]]
 [[game timers]]
