@@ -1,14 +1,14 @@
 The original TetriNET protocol defines the following special blocks and their effects:
 
 |_.#|_.special name|_.sample image|_.what it does|
-| 1 |addline|. !http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_8.jpg!|adds one "garbage" line to the bottom of the target player's board; see [[generating garbage lines]]|
-| 2 |clearline|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_1.jpg!|removes the line at the bottom of the target player's board (the rest of the board is shifted down, and any specials in that line are discarded)|
-| 3 |nukefield|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_2.jpg!|completely clears the target player's board|
-| 4 |randomclear|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_3.jpg!|clears 10 random cells from the target player's board|
-| 5 |switchfield|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_4.jpg!|swaps your board with the target player's|
-| 6 |clearspecials|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_5.jpg!|turns all specials on the target player's board into regular blocks|
-| 7 |gravity|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_6.jpg!|pulls occupied cells on the target player's board down, filling gaps|
-| 8 |quakefield|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_7.jpg!|causes all rows of the target player's board to randomly shift 0 to 3 columns left or right|
-| 9 |blockbomb|.!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_8.jpg!|destroys all blockbomb blocks on the target player's board, and randomly scatters around the board the 8 blocks (in a 3x3 area) surrounding each one|
+| 1 |addline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_8.jpg!|adds one "garbage" line to the bottom of the target player's board; see [[generating garbage lines]]|
+| 2 |clearline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_1.jpg!|removes the line at the bottom of the target player's board (the rest of the board is shifted down, and any specials in that line are discarded)|
+| 3 |nukefield|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_2.jpg!|completely clears the target player's board|
+| 4 |randomclear|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_3.jpg!|clears 10 random cells from the target player's board|
+| 5 |switchfield|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_4.jpg!|swaps your board with the target player's|
+| 6 |clearspecials|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_5.jpg!|turns all specials on the target player's board into regular blocks|
+| 7 |gravity|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_6.jpg!|pulls occupied cells on the target player's board down, filling gaps|
+| 8 |quakefield|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_7.jpg!|causes all rows of the target player's board to randomly shift 0 to 3 columns left or right|
+| 9 |blockbomb|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_8.jpg!|destroys all blockbomb blocks on the target player's board, and randomly scatters around the board the 8 blocks (in a 3x3 area) surrounding each one|
 
 The number in the first column represents the code used by the [[new game rules string]] in specifying the frequencies of the specials. 
