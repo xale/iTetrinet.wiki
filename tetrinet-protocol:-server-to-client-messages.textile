@@ -8,7 +8,7 @@ h2. Player Number:
 
 (The first format is used by the original TetriNET protocol, and the second by the newer Tetrifast protocol.)
 
-Sent to a single client immediately after that client connects, and to any number of clients whenever the server wishes to rearrange the ordering of its connected clients. Specifies the client's "player number". The player with the lowest number is the channel operator, who can start, stop, pause and resume games.
+Sent to a single client immediately after that client connects, and to any number of clients whenever the server wishes to rearrange the ordering of its connected clients. Specifies the client's "player number". The player with the lowest number is the channel operator, who can start, stop, pause and resume games, and who may have other powers, depending on the server and its settings.
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>number</code> | integer | <code>1</code> - <code>6</code> | the player number for the new client's player |
