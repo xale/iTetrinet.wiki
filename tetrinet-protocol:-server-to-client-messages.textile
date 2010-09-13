@@ -1,0 +1,140 @@
+The TetriNET protocol specifies the following message types for communication sent from the server to the client:
+
+h1. Players
+
+h2. Player Number:
+
+<code>playernum <number></code> or <code>)#)(!@(*3 <number></code>
+
+Sent to a single client immediately after that client connects. Specifies the connecting player's player number. The first format is used by the original TetriNET protocol, and the second by the newer Tetrifast protocol.
+
+|_. arguments |_. type |_. values |_. meaning |
+| <code>number</code> | integer | <code>1</code> - <code>6</code> | the player number for the new client's player |
+
+h2. Player Joined:
+
+<code>playerjoin <number> <nickname></code>
+
+Sent to all connected clients when a new player joins the server. Connecting clients are also sent one of these messages for each player already connected to the server.
+
+|_. arguments |_. type |_. values |_. meaning |
+| <code>number</code> | integer | <code>1</code> - <code>6</code> | the new player's player number |
+| <code>nickname</code> | string | | the new player's nickname |
+
+h2. Player Left:
+
+<code>playerleave <number></code>
+
+Sent to all connected clients whenever a player leaves the server.
+
+|_. arguments |_. type |_. values |_. meaning |
+| <code>number</code> | integer | <code>1</code> - <code>6</code> | the number of the player leaving |
+
+h2. Player Team Name
+
+<code>team <number> <team name></code>
+
+Sent to all clients when a player changes his or her team name.
+
+|_. arguments |_. type |_. values |_. meaning |
+| <code>number</code> | integer | <code>1</code> - <code>6</code> | the number of the player whose team changed |
+| <code>team name</code> | string | | the name of the player's new team |
+
+h2. Winlist
+
+<code>winlist <type><name>;<wins> <type><name>;<wins> ... <type><name>;<wins></code>
+
+(Variable-length list of arguments, spaces between each set of three.)
+
+Sent to a single client immediately after that client connects. Specifies the list of players and teams that hold the highest number of wins on this server.
+
+|_. arguments |_. type |_. values |_. meaning |
+| <code>type</code> | char | <code>t</code> or <code>p</code> | specifies whether the entry is a team (<code>t</code>) or a player (<code>p</code>) |
+| <code>name</code> | string | | the name of the player or team |
+| <code>wins</code> | integer | | the number of wins |
+
+h1. Player Communication
+
+h2. Partyline Chat Message:
+
+<code>pline <sendernum> <message></code>
+
+Sent to all players (except the original message sender) whenever a chat message is sent to the partyline (the main chat window.)
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>sendernum</code> | integer | <code>0</code> - <code>6</code> | the player number of the message sender (<code>0</code> indicates messages sent by the server) |
+| <code>message</code> | string | | the contents of the message. may contain [[formatting characters|partyline formatting characters]] |
+
+h2. Partyline Chat Action:
+
+<code>plineact <sendernum> <action></code>
+
+Sent to all players (except the original message sender) whenever an "action" message (a message beginning with <code>/me</code>, also known as an emote) is sent to the partyline.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the player number of the message sender (I do not believe the server can send action messages) |
+| <code>message</code> | string | | the message contents following the <code>/me</code> token |
+
+h2. Game Chat Message:
+
+<code>gmsg <message></code>
+
+Sent to all players (<i>including</i> the original message sender) whenever a message is sent to the game chat field. Note that the sender's player number is not sent along with the message; clients generally include the player's nickname in the message itself.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>message</code> | string | | the contents of the chat message |
+
+h1. Gameplay
+
+h2. New Game:
+
+See [[new game rules string]]
+
+h2. In-Game:
+
+<code>ingame</code>
+
+Sent to a single client when that client connects if there is a game in-progress on the server.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+|\4=. (no arguments) |
+
+h2. Field Update:
+
+See [[field updates]]
+
+h2. Level Update:
+
+<code>lvl <playernumber> <level></code>
+
+Sent to all clients whenever a player's game level changes.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>playernumber</code>| integer | <code>1</code> - <code>6</code> | the player number whose game level has changed |
+| <code>level</code> | integer | | the player's new game level |
+
+h2. Special Used:
+
+<code>sb <targetnum> <specialtype> <sendernum></code>
+
+Sent to all clients (except the sender of the special) whenever a special block is used.
+
+h2. Classic-Style Add Lines:
+
+<code>sb <targetnum> cs<numlines> 0</code>
+
+(A minor variation of the "special used" message, above.)
+
+Sent to all clients whenever a [[classic-style add|classic-style adds]] occurs.
+
+h2. Player Lost:
+
+h2. Player Won:
+
+h2. Pause Game:
+
+h2. End Game:
+
+h1. Miscellaneous
+
+h2. No Connecting:
