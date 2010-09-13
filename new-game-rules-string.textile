@@ -12,7 +12,7 @@ or
 
 <pre><code>******* <starting height> <starting level> <lines per level> <level increment> <lines per special> <specials added> <special capacity> <block frequencies> <special frequencies> <average levels> <classic rules></code></pre>
 
-|_{width:140px}. argument |_{width:70px}. type |_{width:45px}. values |_. meaning |
+|_{width:140px}. argument |_{width:75px}. type |_{width:45px}. values |_. meaning |
 | <code>starting height</code> | integer | <code>≥0</code> | the number of [[garbage lines|generating garbage lines]] that should be present at the bottom of each player's field when the game starts |
 | <code>starting level</code> | integer | <code>≥1</code> | the level at which all players begin the game |
 | <code>lines per level</code> | integer | <code>≥1</code> | the number of lines a player must clear to advance to the next level |
