@@ -116,7 +116,7 @@ h2. Player Lost:
 
 Sent when the local player loses the game; i.e., when his or her field is full to the point that the next block cannot be moved onto it.
 
-_Implementation note:_ some servers (for instance) expect the client to send a randomly-filled "death field" (via a [[field update|field updates]] message) after the player loses, but before sending the "player lost" message.
+_Implementation note:_ some servers (Jetrix for instance) expect the client to send a randomly-filled "death field" (via a [[field update|field updates]] message) after the player loses, but before sending the "player lost" message.
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>playernum</code> | integer | <code>1</code> - <code>6</code> | the local player's player number |
