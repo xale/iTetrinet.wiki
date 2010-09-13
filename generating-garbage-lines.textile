@@ -10,7 +10,7 @@ Example implementation (in C, using BSD's <code>random()</code>; substitute your
 {
     field_contents[garbage_row][column] = random() % (NUM_CELL_COLORS + 1);
 }
-field_contents[garbage_ row][random() % NUM_COLUMNS] = 0;
+field_contents[garbage_row][random() % NUM_COLUMNS] = 0;
 </code></pre>
 
 A different garbage-line algorithm is used for [[classic-style adds]].
