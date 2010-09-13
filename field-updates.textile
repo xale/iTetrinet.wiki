@@ -33,7 +33,7 @@ The first character of a partial field update lies between ASCII <code>0x21</cod
 
 A partial update can contain more than one of the characters in this list, and will always contain one of them as the first character.
 
-Characters other than these correspond to coordinates on the board, indexed in in column-row order, left-to-right and top-to-bottom, with the ASCII character <code>'3'</code> (<code>0x33</code>, decimal <code>51</code>) representing <code>0</code>, and characters with higher ASCII values representing higher indexes (note that this means that the letters will always be uppercase.)
+Characters other than these correspond to coordinates on the board, indexed in in column-row order, left-to-right and top-to-bottom, with the ASCII character <code>'3'</code> (<code>0x33</code>, decimal <code>51</code>) representing <code>0</code>, and characters with higher ASCII values representing higher indexes.
 
 !http://xale.acm.jhu.edu/images/tetrinet-board-indexes.png!
 
