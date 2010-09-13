@@ -22,8 +22,20 @@ h2. Client Info:
 
 (Optional; not part of the protocol)
 
-Used to send the name and version of the client application to the server. Not all servers will accept this message; those that do will request it by sending a Client Info Request (see [[tetrinet protocol: server-to-client messages]]) first.
+Used to send the name and version of the client application to the server. Not all servers will accept this message—those that do will request it by sending a Client Info Request (see [[tetrinet protocol: server-to-client messages]]) first.
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>client name</code> | string | | the name of the client application (e.g., "iTetrinet") |
 | <code>version number</code> | string | | the client application version number, as a string (e.g., "1.0.0") |
+
+h1. Player Communication
+
+h2. Partyline Chat Message:
+
+<code>pline <sendernum> <message></code>
+
+Used to send partyline chat messages to the other players on the server. This message is usually echoed to all other connected clients, but many servers support the use of slash commands, (such as <code>/help</code> or <code>/list</code>) which are handled by the server and not echoed. Note that <code>/me</code> is <i>not</i> a server-side slash command; see "Partyline Action Message," below.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the |
+| <code>message</code> | string | | the contents of the message to send. may contain [[formatting characters|partyline formatting characters]] |
