@@ -32,7 +32,7 @@ The number of specials added to a player's board when he or she completes the re
 The number of specials each player can hold in their queue at a given time. Specials collected beyond this number are discarded.
 
 <code>block frequencies</code>
-This string of 100 numbers represents the frequency (each number being 1% of the total) of occurrence for each of the different block types:
+This string of 100 numbers represents the frequency of occurrence (each number being 1%) for each of the different block types:
 
 |number|block type|image|
 |1|line|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_1.jpg!|
