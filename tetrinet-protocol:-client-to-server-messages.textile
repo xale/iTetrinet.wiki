@@ -1,5 +1,7 @@
 The TetriNET protocol specifies the following message types for communication sent from the client to the server it is connected to:
 
+(Note: "local player" is a convention referring to the user of the client sending the message.)
+
 h1. Connecting
 
 h2. Login:
@@ -10,10 +12,10 @@ h2. Team Name:
 
 <code>team <number> <team name></code>
 
-Sent to the server immediately after the client's local player's number is received. Identifies the name of the team the player plays for.
+Sent to the server immediately after the local player's player number is received. Identifies the name of the team the local player plays for.
 
 |_. arguments |_. type |_. values |_. meaning |
-| <code>number</code> | integer | <code>1</code> - <code>6</code> | the client's local player's number |
+| <code>number</code> | integer | <code>1</code> - <code>6</code> | the local player's player number |
 | <code>team name</code> | string | | the name of the local player's team |
 
 h2. Client Info:
@@ -34,8 +36,8 @@ h2. Partyline Chat Message:
 
 <code>pline <sendernum> <message></code>
 
-Used to send partyline chat messages to the other players on the server. This message is usually echoed to all other connected clients, but many servers support the use of slash commands, (such as <code>/help</code> or <code>/list</code>) which are handled by the server and not echoed. Note that <code>/me</code> is <i>not</i> a server-side slash command; see "Partyline Action Message," below.
+Used to send partyline chat messages from the local player to the other players on the server. This message is usually echoed to all other connected clients, but many servers support the use of slash commands, (such as <code>/help</code> or <code>/list</code>) which are handled by the server and not echoed. Note that <code>/me</code> is <i>not</i> a server-side slash command; see "Partyline Action Message," below.
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
-| <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the |
+| <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the local player's player number |
 | <code>message</code> | string | | the contents of the message to send. may contain [[formatting characters|partyline formatting characters]] |
