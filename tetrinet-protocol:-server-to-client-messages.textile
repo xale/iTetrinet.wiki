@@ -17,9 +17,7 @@ h2. Player Joined:
 
 <code>playerjoin <number> <nickname></code>
 
-Sent to all connected clients when a new player joins the server. Connecting clients are also sent one of these messages for each player already connected to the server.
-
-NOTE: Some servers will send this message to the joining client immediately after he or she joins.
+Sent to all connected clients when a new player joins the server. Connecting clients are also sent one of these messages for each player already connected to the server. Note that some servers will send this message to the joining client immediately after he or she joins.
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>number</code> | integer | <code>1</code> - <code>6</code> | the new player's player number |
@@ -73,7 +71,7 @@ h2. Partyline Chat Action:
 
 <code>plineact <sendernum> <action></code>
 
-Sent to all players (except the original message sender) whenever an "action" message (a message beginning with <code>/me</code>, also known as an emote) is sent to the partyline.
+Sent to all players (<i>excluding</i> the original message sender) whenever an "action" message (a message beginning with <code>/me</code>, also known as an emote) is sent to the partyline.
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the player number of the message sender (I do not believe the server can send action messages) |
@@ -98,7 +96,7 @@ h2. In-Game:
 
 <code>ingame</code>
 
-Sent to a single client when that client connects if there is a game in-progress on the server.
+Sent to a single client when that client connects. Indicates that there is a game in-progress on the server.
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 |\4=. (no arguments) |
@@ -121,7 +119,7 @@ h2. Special Used:
 
 <code>sb <targetnum> <specialtype> <sendernum></code>
 
-Sent to all clients (except the sender of the special) whenever a [[special block|special blocks]] is used.
+Sent to all clients (<i>excluding</i> the sender of the special) whenever a [[special block|special blocks]] is used.
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>targetnum</code> | integer | <code>0</code> - <code>6</code> | the number of the player who is the target of the special (<code>0</code> indicates all players) |
@@ -134,7 +132,7 @@ h2. Classic-Style Add-Lines:
 
 (A minor variation of the "Special Used" message, above.)
 
-Sent to all clients (except the sender) whenever a player completes multiple lines in a game with "classic mode" enabled, (see [[new game rules string]]) triggering a [[classic-style add|classic-style adds]]. The <code>targetnum</code> argument should always be <code>0</code>, since classic-style adds affect all players except the sender.
+Sent to all clients (<i>excluding</i> the sender) whenever a player completes multiple lines in a game with "classic mode" enabled, (see [[new game rules string]]) triggering a [[classic-style add|classic-style adds]]. The <code>targetnum</code> argument should always be <code>0</code>, since classic-style adds affect all players except the sender.
 
 |_. arguments |_. type |_{width:70px}. values |_. meaning |
 | <code>numlines</code> | char | <code>1</code>, <code>2</code>, or <code>4</code> | the number of lines added to field <i>(not necessarily the same as the number of lines cleared)</i> |
@@ -144,7 +142,7 @@ h2. Player Lost:
 
 <code>playerlost <playernum></code>
 
-Sent to all clients (including the player in question) when a player's board fills up and he or she loses the game in progress.
+Sent to all clients (<i>including</i> the player in question) when a player's board fills up and he or she loses the game in progress.
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>playernum</code> | integer | <code>1</code> - <code>6</code> | the number of the player who has lost the game |
@@ -194,7 +192,7 @@ h2. Client Info Request:
 
 (Optional; not part of the protocol)
 
-A modified level-update message, this message is sent by some servers to a single client after that client connects. It is used as a request for the client's application info; see [[tetrinet protocol: client-to-server messages|tetrinet protocol: client-to-server messages#Client Info]]
+A modified level-update message, this message is sent by some servers to a single client after that client connects. It is used as a request for the client's application info; see "Client Info" under [[tetrinet protocol: client-to-server messages]]
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 |\4=. (no arguments) |
