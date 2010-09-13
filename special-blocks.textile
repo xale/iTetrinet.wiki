@@ -1,6 +1,6 @@
 The original TetriNET protocol defines the following special blocks and their effects:
 
-|_.#|_.char|_.special name|_.sample image|_.what it does|
+|_.#|_.char|_.special name|_.sample image|_.effect|
 |<code>1</code>|<code>a</code>|addline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-5_8.jpg!|adds one [[garbage line|generating garbage lines]] to the bottom of the target player's field|
 |<code>2</code>|<code>c</code>|clearline|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_1.jpg!|removes the line at the bottom of the target player's field (the rest of the field is shifted down, and any specials in that line are discarded)|
 |<code>3</code>|<code>n</code>|nukefield|!http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_2.jpg!|completely clears the target player's field|
