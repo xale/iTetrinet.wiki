@@ -1,4 +1,4 @@
-In a game of Tetrinet, the following behaviors are governed by time:
+In a game of Tetrinet, the following behaviors are governed by timers:
 
 |_.action|_{width:200px}.time|_{width:120px}.notes|
 |delay after game starts before first falling piece appears|not yet known|need to examine GTetrinet source|
