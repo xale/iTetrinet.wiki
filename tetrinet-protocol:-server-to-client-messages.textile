@@ -170,10 +170,22 @@ h2. End Game:
 
 <code>endgame</code>
 
+Sent to all clients at the end of a game. Games end when all but one player has been eliminated, or when the operator ends the game early.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+|\4=. (no arguments) |
+
 h1. Miscellaneous
 
 h2. No Connecting:
 
 <code>noconnecting <reason></code>
 
+Sent to a single client when it attempts to connect to a server, as an error message telling the client that it cannot connect to the server at this time.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>reason</code> | string | | an error message detailing why the server has refused the client's connection |
+
 h2. Heartbeat:
+
+A blank message (just a terminator character) sent to all clients periodically to keep the connection open. No action is required, but clients will probably want to send a heartbeat of their own, to keep the server's read socket open.
