@@ -8,10 +8,10 @@ The field update message, which is identical for both the server-to-client and c
 
 The second argument comes in two forms. The longer, but simpler, form is referred to as a "fieldstring", which consists of 264 (12 * 22) characters, each representing a single cell on the field, indexed left-to-right, then top-to-bottom, starting with the top-left corner of the field.
 An example fieldstring:
-<pre><code>00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000510000000055511101000a555511010005555a5101022r525521010225222c22</code></pre>Numbers represent normal, colored cells, (with zeroes being empty space) while letters represent [[special blocks]].
+<pre><code>00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000510000000055511101000a555511010005555a5101022r525521010225222c22</code></pre>Numbers represent normal, colored cells, (with zeroes being empty space) while letters (which will always be lowercase) represent [[special blocks]].
 
 The second, shorter form of field update is a partial update:
-<code>#8f7g8g9g</code>
+<code>#8F7G8G9G</code>
 The first character of a partial field update lies between ASCII <code>0x21</code> and <code>0x2F</code>. These values correspond to a color of cell, or type of special block:
 
 |_.character |_. ASCII code |_. cell type |_. sample image |
@@ -31,6 +31,6 @@ The first character of a partial field update lies between ASCII <code>0x21</cod
 | <code>.</code> | <code>0x2E</code> / <code>46</code> | quakefield | !http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_21.jpg! |
 | <code>/</code> | <code>0x2F</code> / <code>47</code> | block bomb | !http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_22.jpg! |
 
-A partial update can contain more than one of the characters in this list, but will always contain one of them as the first character.
+A partial update can contain more than one of the characters in this list, and will always contain one of them as the first character.
 
-Characters other than these correspond to coordinates on the board, indexed in in column-row order, left-to-right and top-to-bottom, with the ASCII character <code>'3'</code> (<code>0x33</code>, decimal <code>51</code>) representing <code>0</code>, and characters with higher ASCII values representing higher indexes.
+Characters other than these correspond to coordinates on the board, indexed in in column-row order, left-to-right and top-to-bottom, with the ASCII character <code>'3'</code> (<code>0x33</code>, decimal <code>51</code>) representing <code>0</code>, and characters with higher ASCII values representing higher indexes (note that this means that the letters will always be uppercase.)
