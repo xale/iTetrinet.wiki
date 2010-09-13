@@ -23,7 +23,7 @@ The number of cleared lines required for a player to advance to the next level.
 The number of levels a player advances when he or she completes the requisite number of lines, specified by <code>lines per level</code>.
 
 <code>lines per special</code>
-When a player clears this number of lines, a specials are added to the board.
+When a player clears this number of lines, specials are added to his or her board.
 
 <code>specials added</code>
 The number of specials added to a player's board when he or she completes the requisite number of lines, specified by <code>lines per special</code>.
