@@ -46,8 +46,17 @@ h2. Partyline Chat Action:
 
 <code>plineact <sendernum> <action></code>
 
-Used to send partyline actions (messages beginning with <code>/me</code>, also known as emotes) from the local player to other players on the server. These messages should <i>not</i> contain the <code>/me</code> token.
+Used to send partyline actions (messages beginning with <code>/me</code>, also known as emotes) from the local player to the other players on the server. These messages should <i>not</i> contain the <code>/me</code> token.
 
 |_. arguments |_. type |_{width:45px}. values |_. meaning |
 | <code>sendernum</code> | integer | <code>1</code> - <code>6</code> | the local player's player number |
 | <code>message</code> | string | | the message contents following the <code>/me</code> token |
+
+h2. Game Chat Message:
+
+<code>gmsg <message></code>
+
+Used to send a game message (i.e., a message sent from the chat field underneath the game fields) from the local player to the other players on the server. Note that this message does not contain the local player's player number, and, as a result, the receiving client does not know from whom it came. It is recommended that clients append the local player's nickname to the front of the message contents before sending it.
+
+|_. arguments |_. type |_{width:45px}. values |_. meaning |
+| <code>message</code> | string | | the contents of the chat message, perhaps with the local player's nickname appended in front |
