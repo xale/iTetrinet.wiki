@@ -19,6 +19,8 @@ h2. Player Joined:
 
 Sent to all connected clients when a new player joins the server. Connecting clients are also sent one of these messages for each player already connected to the server.
 
+NOTE: Some servers will send this message to the joining client immediately after he or she joins, some will not.
+
 |_. arguments |_. type |_. values |_. meaning |
 | <code>number</code> | integer | <code>1</code> - <code>6</code> | the new player's player number |
 | <code>nickname</code> | string | | the new player's nickname |
@@ -36,7 +38,7 @@ h2. Player Team Name
 
 <code>team <number> <team name></code>
 
-Sent to all clients when a player changes his or her team name.
+Sent to all clients when a player identifies or changes his or her team name.
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>number</code> | integer | <code>1</code> - <code>6</code> | the number of the player whose team changed |
