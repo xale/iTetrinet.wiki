@@ -1,4 +1,4 @@
-The field update message, which is identical for both the server-to-client and client to server versions, has the following format:
+The field update message, which is identical for both the server-to-client and client-to-server versions, has the following format:
 
 <code>f <playernum> <fieldstring></code>
 
