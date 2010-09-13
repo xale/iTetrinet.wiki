@@ -3,7 +3,7 @@ Welcome to the iTetrinet wiki! I've mostly dedicated it to crap in the Tetrinet 
 [[new game rules string]]
 [[chat channels]]
 [[what the specials do]]
-[game timers]
+[[game timers]]
 [[generating garbage lines]]
 [[classic mode]]
 
