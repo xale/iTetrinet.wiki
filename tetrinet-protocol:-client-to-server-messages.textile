@@ -20,7 +20,7 @@ Sent to the server immediately after the local player's player number is receive
 
 h2. Client Info:
 
-<code>playernum <client name> <version number></code>
+<code>playernum <client name> <client version></code>
 
 (Optional; not part of the protocol)
 
@@ -28,7 +28,7 @@ Used to send the name and version of the client application to the server. Not a
 
 |_. arguments |_. type |_. values |_. meaning |
 | <code>client name</code> | string | | the name of the client application (e.g., "iTetrinet") |
-| <code>version number</code> | string | | the client application version number, as a string (e.g., "1.0.0") |
+| <code>client version</code> | string | | the client application's version number, as a string (e.g., "1.0.0") |
 
 h1. Player Communication
 
