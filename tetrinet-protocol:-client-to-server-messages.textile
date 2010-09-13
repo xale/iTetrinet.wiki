@@ -15,4 +15,5 @@ h2. Client Info:
 Used to send the name and version of the client application to the server. Not all servers will accept this message; those that do will request it by sending a Client Info Request (see [[tetrinet protocol: server-to-client messages]]) first.
 
 |_. arguments |_. type |_. values |_. meaning |
-| <code>number</code> | integer | <code>1</code> - <code>6</code> | the player number for the new client's player |
+| <code>client name</code> | string | | the name of the client application (e.g., "iTetrinet") |
+| <code>version number</code> | string | | the client application version number, as a string (e.g., "1.0.0") |
