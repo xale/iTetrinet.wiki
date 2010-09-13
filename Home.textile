@@ -4,6 +4,7 @@ Welcome to the iTetrinet wiki! I've mostly dedicated it to details in the Tetrin
 [[chat channels]]
 [[new game rules string]]
 [[game timers]]
+[[field updates]]
 [[adding specials to the field]]
 [[special blocks]]
 [[classic-style adds]]
