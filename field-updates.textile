@@ -14,7 +14,7 @@ The second, shorter form of field update is a partial update:
 <code>#8F7G8G9G</code>
 The first character of a partial field update lies in the range of ASCII <code>0x21</code> to <code>0x2F</code>, inclusive. These values correspond to a color of cell, or type of special block:
 
-|_.character |_. ASCII code |_. cell type |_. sample image |
+|_.character |_. ASCII value |_. cell type |_. sample image |
 | <code>!</code> | <code>0x21</code> / <code>33</code> | empty | |
 | <code>"</code> | <code>0x22</code> / <code>34</code> | blue cell | !http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_9.jpg! |
 | <code>#</code> | <code>0x23</code> / <code>35</code> | yellow cell | !http://home.powertech.no/prefect/www.tetrinet.us/staticpages/tnetproto-6_10.jpg! |
