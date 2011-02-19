@@ -20,7 +20,7 @@ Sent to the server immediately after the local player's player number is receive
 
 h2. Client Info:
 
-<code>playernum <client name> <client version></code>
+<code>clientinfo <client name> <client version></code>
 
 (Optional; not part of the protocol)
 
