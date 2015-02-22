@@ -13,4 +13,4 @@ for i, c in enumerate(reg_str):
     dec = ((dec + ord(c)) % 255) ^ ord(h[i % len(h)])
     encoded += '{:02X}'.format(dec)
 ```
-This yields the encoded string `0045933A9A34AB34953C91356CF26ED177F55BF65948405CBBDE`.
+For an initial random value of `dec=128`, this yields the encoded string `80C512B4114A81DB7DC71DBEE70E4588CD1ABF13B5E42F6F96F9`.
